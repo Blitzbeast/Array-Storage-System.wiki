@@ -51,4 +51,6 @@ and changing TYPE to one of the following :
 - populated : get a list containing the indexes of all populated elements **(sorted backward)**.
 - unused : get a list containing the indexes of all unused elements **(sorted backward)**.
 
+!!! `VALUE` is inserted into curly brackets so it must be provided as a string of the format `"foo:bar"` instead of `{foo:bar}` !!!
+
 You can access the results in the storage namespace `ass:query root.result`.

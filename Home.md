@@ -17,6 +17,7 @@ Starting from scratch, you only need to run two commands before being able to wo
 
 The exception system will detect most basic mistakes and stop the function, sending a message in the chat (unless you disabled exception broadcast).
 ## **Getting started**
+Be aware that this tutorial is not fully compatible with version 0.1.0 since some functions changed.
 ### Step 1 : installing the datapack
 When you first install this datapack a message should appear in chat, confirming that it has been correctly installed.
 
